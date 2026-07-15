@@ -25,6 +25,7 @@ const campusLinks = [
   { to: '/events', label: 'Events' },
   { to: '/campus-tour', label: 'Campus Tour' },
   { to: '/student-portal', label: 'Student Portal' },
+  { to: '/designers', label: 'Website Designers' },
 ]
 
 function Dropdown({ label, links, open, onToggle, onNavigate, mobile = false }) {

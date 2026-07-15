@@ -1,18 +1,39 @@
 {
-  "projectTitle": "Riphah International College & University Kot Momin — Official Website",
-  "designedBy": "Website Designed By",
+  "projectTitle": "Riphah International College & University Kot Momin",
+  "projectType": "Official College Website Project",
+  "designedBy": "Website Designed & Developed By",
+  "tech": "React.js · JSX · CSS Modules · React Router",
   "groupLeader": {
     "name": "Samavia Arshad",
     "role": "Group Leader",
-    "class": "ADP IT Management"
+    "class": "ADP IT Management",
+    "focus": "Project leadership, UI structure, and team coordination",
+    "initials": "SA"
   },
   "members": [
-    { "name": "Saba Amjad", "role": "Frontend Developer" },
-    { "name": "Muqadar Bahar", "role": "UI Developer" }
+    {
+      "name": "Saba Amjad",
+      "role": "Group Member",
+      "focus": "Frontend development & page layouts",
+      "initials": "SA"
+    },
+    {
+      "name": "Muqadar Bahar",
+      "role": "Group Member",
+      "focus": "UI design support & content styling",
+      "initials": "MB"
+    }
+  ],
+  "credits": [
+    "Complete multi-page college website",
+    "Responsive design for mobile & desktop",
+    "Admissions, academics, and campus facilities modules",
+    "Professional blue university theme"
   ],
   "certificate": {
-    "title": "Certificate of Completion",
-    "subtitle": "This website project was developed as part of the ADP IT Management program.",
-    "institution": "Riphah International College & University Kot Momin"
+    "title": "Project Credit Certificate",
+    "subtitle": "This official college website was designed and developed as an ADP IT Management group project.",
+    "institution": "Riphah International College & University Kot Momin",
+    "program": "ADP IT Management"
   }
 }
