@@ -1,0 +1,83 @@
+{
+  "intro": "The Central Library at Riphah International College & University Kot Momin provides a calm, resource-rich environment for study, research, and academic growth.",
+  "images": [
+    {
+      "id": 1,
+      "title": "Main Library Hall",
+      "caption": "Spacious central reading and reference area",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=900&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Book Shelves",
+      "caption": "Organized academic and reference collections",
+      "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=900&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Reading Area",
+      "caption": "Quiet individual study zones",
+      "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=900&q=80"
+    },
+    {
+      "id": 4,
+      "title": "Digital Library Corner",
+      "caption": "Computer stations for e-resources",
+      "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80"
+    }
+  ],
+  "books": {
+    "title": "Books & Collections",
+    "description": "Our library maintains a growing collection of textbooks, reference materials, journals, and exam preparation resources across all major programs.",
+    "stats": [
+      { "label": "Total Books", "value": "10,000+" },
+      { "label": "Reference Titles", "value": "1,200+" },
+      { "label": "Journals", "value": "150+" },
+      { "label": "Daily Visitors", "value": "300+" }
+    ],
+    "categories": [
+      "Science & Mathematics",
+      "Computer Science & IT",
+      "English & Literature",
+      "Commerce & Business",
+      "Islamic Studies",
+      "General Knowledge & Competitive Exam Prep"
+    ]
+  },
+  "readingArea": {
+    "title": "Reading Area",
+    "description": "Dedicated reading halls designed for focused study with comfortable seating, proper lighting, and a disciplined academic atmosphere.",
+    "features": [
+      "Individual study desks",
+      "Group discussion tables",
+      "Air-conditioned halls",
+      "Silent study zones",
+      "Extended hours during exams"
+    ]
+  },
+  "digitalLibrary": {
+    "title": "Digital Library",
+    "description": "Students can access e-books, research databases, past papers, and online learning materials through campus digital library stations.",
+    "features": [
+      "E-book and journal access",
+      "Past papers archive",
+      "Research database browsing",
+      "High-speed campus internet",
+      "Librarian support for digital resources"
+    ],
+    "resources": [
+      "HEC Digital Library (demo access)",
+      "Program-wise past papers",
+      "Online encyclopedias",
+      "Subject video lectures"
+    ]
+  },
+  "facilities": [
+    "Book issue and return counter",
+    "Reference and research assistance desk",
+    "Photocopy and printing support",
+    "Library membership cards for students",
+    "New arrivals and recommended reading display",
+    "Islamic and moral literature section"
+  ]
+}

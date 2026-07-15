@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Main Academic Block",
+    "caption": "Lecture halls and administration",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=900&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Computer Laboratory",
+    "caption": "Hands-on IT learning",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Central Library",
+    "caption": "Quiet study spaces",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=900&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Biology Lab",
+    "caption": "Practical science sessions",
+    "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=900&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Sports Ground",
+    "caption": "Fitness and teamwork",
+    "image": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=900&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Student Cafeteria",
+    "caption": "Campus dining area",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80"
+  }
+]

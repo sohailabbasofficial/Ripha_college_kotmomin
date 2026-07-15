@@ -1,0 +1,80 @@
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.featureItem {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  padding: 1rem;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.featureItem svg {
+  color: var(--primary);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.menuTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.menuTable th,
+.menuTable td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.menuTable th {
+  background: var(--accent);
+  color: var(--primary-dark);
+}
+
+.sportGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.sportCard {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.sportPhoto {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.sportBody {
+  padding: 1.25rem;
+}
+
+.sportCard:hover {
+  transform: translateY(-5px);
+}
+
+.sportBody .sportIcon {
+  margin-bottom: 0.85rem;
+}
+
+@media (max-width: 720px) {
+  .featureGrid,
+  .sportGrid {
+    grid-template-columns: 1fr;
+  }
+}

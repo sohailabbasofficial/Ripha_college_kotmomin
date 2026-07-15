@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "How can I apply for admission?",
+    "answer": "Visit the Admissions page, review eligibility and documents, then click Apply Now or contact the campus admissions office."
+  },
+  {
+    "id": 2,
+    "question": "What programs are offered?",
+    "answer": "We offer Intermediate (FSC, FA, ICS, FA IT, DIT) and ADP programs including IT, English, Computer Science, and Zoology."
+  },
+  {
+    "id": 3,
+    "question": "Does the campus have computer and biology labs?",
+    "answer": "Yes. Modern computer labs and a fully equipped biology lab are available for practical sessions."
+  },
+  {
+    "id": 4,
+    "question": "Is there a library and digital resources?",
+    "answer": "The Central Library provides books, reading halls, and digital library access for enrolled students."
+  },
+  {
+    "id": 5,
+    "question": "How can I contact the campus?",
+    "answer": "Use the Contact page, call the campus phone number, or message via the floating WhatsApp button."
+  }
+]

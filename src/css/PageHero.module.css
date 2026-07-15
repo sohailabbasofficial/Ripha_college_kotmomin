@@ -1,0 +1,61 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(158, 197, 254, 0.45), transparent 35%),
+    radial-gradient(circle at 88% 10%, rgba(11, 94, 215, 0.2), transparent 30%),
+    linear-gradient(135deg, #eef5ff 0%, #dbeafe 45%, #cfe2ff 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 3.5rem 0 3.75rem;
+}
+
+.inner {
+  display: grid;
+  gap: 1rem;
+  max-width: 760px;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  color: var(--primary-dark);
+  line-height: 1.2;
+}
+
+.hero p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  max-width: 620px;
+}
+
+.crumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.crumb a {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.crumb a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 2.5rem 0 2.75rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+}

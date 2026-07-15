@@ -1,0 +1,99 @@
+{
+  "categories": [
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "subtitle": "Two-year board programs preparing students for higher education and professional pathways.",
+      "programs": [
+        {
+          "id": "fsc",
+          "name": "FSC",
+          "fullName": "Faculty of Science (FSc)",
+          "duration": "2 Years",
+          "stream": "Pre-Medical / Pre-Engineering",
+          "description": "Science stream with Physics, Chemistry, Biology or Mathematics for medical and engineering careers.",
+          "icon": "science"
+        },
+        {
+          "id": "fa",
+          "name": "FA",
+          "fullName": "Faculty of Arts (FA)",
+          "duration": "2 Years",
+          "stream": "Arts & Humanities",
+          "description": "Arts program covering languages, Islamic studies, Pakistan studies, and social sciences.",
+          "icon": "arts"
+        },
+        {
+          "id": "ics",
+          "name": "ICS",
+          "fullName": "Intermediate in Computer Science",
+          "duration": "2 Years",
+          "stream": "Computer Science",
+          "description": "Computer science foundation with programming, databases, and mathematics for IT pathways.",
+          "icon": "computer"
+        },
+        {
+          "id": "fa-it",
+          "name": "FA IT",
+          "fullName": "FA with Information Technology",
+          "duration": "2 Years",
+          "stream": "Arts + IT",
+          "description": "Arts stream integrated with IT fundamentals for students interested in digital skills.",
+          "icon": "it"
+        },
+        {
+          "id": "dit",
+          "name": "DIT",
+          "fullName": "Diploma in Information Technology",
+          "duration": "1 Year",
+          "stream": "Technical IT",
+          "description": "Practical IT diploma focused on hardware, software, networking, and office applications.",
+          "icon": "diploma"
+        }
+      ]
+    },
+    {
+      "id": "adp",
+      "title": "ADP Programs",
+      "subtitle": "Associate Degree Programs for focused two-year higher education and career readiness.",
+      "programs": [
+        {
+          "id": "adp-it",
+          "name": "ADP IT",
+          "fullName": "Associate Degree in Information Technology",
+          "duration": "2 Years",
+          "stream": "Information Technology",
+          "description": "Applied IT degree covering systems, networking, web technologies, and enterprise tools.",
+          "icon": "it"
+        },
+        {
+          "id": "adp-english",
+          "name": "ADP English",
+          "fullName": "Associate Degree in English",
+          "duration": "2 Years",
+          "stream": "English Literature",
+          "description": "Literature, linguistics, and communication skills for academic and professional growth.",
+          "icon": "english"
+        },
+        {
+          "id": "adp-cs",
+          "name": "ADP Computer Science",
+          "fullName": "Associate Degree in Computer Science",
+          "duration": "2 Years",
+          "stream": "Computer Science",
+          "description": "Programming, algorithms, databases, and software development foundations.",
+          "icon": "computer"
+        },
+        {
+          "id": "adp-zoology",
+          "name": "ADP Zoology",
+          "fullName": "Associate Degree in Zoology",
+          "duration": "2 Years",
+          "stream": "Biological Sciences",
+          "description": "Animal sciences, ecology, and lab-based learning for health and research pathways.",
+          "icon": "science"
+        }
+      ]
+    }
+  ]
+}

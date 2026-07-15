@@ -1,0 +1,113 @@
+{
+  "requirements": [
+    "Completed secondary / higher secondary education (or equivalent)",
+    "Attested academic transcripts and certificates",
+    "Copy of CNIC / B-Form and recent photographs",
+    "Character certificate from previous institution",
+    "Domicile certificate (where applicable)",
+    "Parent / guardian CNIC copy",
+    "Admission form duly filled and signed"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Submit Application",
+      "text": "Complete the online or campus application form with accurate personal and academic details."
+    },
+    {
+      "step": 2,
+      "title": "Document Verification",
+      "text": "Provide original documents for verification at the admissions office."
+    },
+    {
+      "step": 3,
+      "title": "Interview / Entry Test",
+      "text": "Appear for program-specific interview or entry assessment if required."
+    },
+    {
+      "step": 4,
+      "title": "Fee Submission",
+      "text": "Confirm your seat by depositing admission and semester fees."
+    },
+    {
+      "step": 5,
+      "title": "Enrollment",
+      "text": "Receive enrollment confirmation, student ID, and orientation schedule."
+    }
+  ],
+  "eligibility": [
+    {
+      "program": "Intermediate (FSc / ICS / ICom)",
+      "criteria": [
+        "Matriculation or equivalent with required marks as per board policy",
+        "Age and subject combination suitable for chosen stream",
+        "Satisfactory conduct record from previous school"
+      ]
+    },
+    {
+      "program": "Associate Degree (ADP)",
+      "criteria": [
+        "Intermediate or equivalent qualification",
+        "Minimum required percentage in relevant subjects",
+        "Document verification and interview where applicable"
+      ]
+    },
+    {
+      "program": "Undergraduate (BS / BBA)",
+      "criteria": [
+        "Intermediate or A-Level equivalent with required marks",
+        "Program-specific subject prerequisites",
+        "Entry test or interview for selected programs"
+      ]
+    }
+  ],
+  "feeStructure": [
+    {
+      "program": "FSc Pre-Medical / Pre-Engineering",
+      "admissionFee": "PKR 5,000",
+      "semesterFee": "PKR 28,000",
+      "annualTotal": "PKR 61,000"
+    },
+    {
+      "program": "ICS / ICom",
+      "admissionFee": "PKR 5,000",
+      "semesterFee": "PKR 26,000",
+      "annualTotal": "PKR 57,000"
+    },
+    {
+      "program": "ADP Commerce",
+      "admissionFee": "PKR 6,000",
+      "semesterFee": "PKR 32,000",
+      "annualTotal": "PKR 70,000"
+    },
+    {
+      "program": "BS Computer Science / IT",
+      "admissionFee": "PKR 8,000",
+      "semesterFee": "PKR 45,000",
+      "annualTotal": "PKR 98,000"
+    },
+    {
+      "program": "BBA",
+      "admissionFee": "PKR 8,000",
+      "semesterFee": "PKR 42,000",
+      "annualTotal": "PKR 92,000"
+    },
+    {
+      "program": "BS English",
+      "admissionFee": "PKR 7,000",
+      "semesterFee": "PKR 38,000",
+      "annualTotal": "PKR 83,000"
+    }
+  ],
+  "deadlines": [
+    { "program": "Intermediate Programs", "deadline": "August 30, 2026" },
+    { "program": "Undergraduate Programs", "deadline": "September 15, 2026" },
+    { "program": "Associate Degree Programs", "deadline": "September 10, 2026" }
+  ],
+  "feeNotes": [
+    "Merit and need-based scholarships available for deserving students.",
+    "Sibling discount may apply as per campus policy.",
+    "Fee structure is reviewed annually and shared at the time of admission.",
+    "Laboratory, library, and examination charges may apply separately."
+  ]
+}

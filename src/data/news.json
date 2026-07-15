@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Fall 2026 Admission Applications Now Open",
+    "date": "2026-07-10",
+    "category": "Admissions",
+    "excerpt": "Apply online or visit campus for Intermediate, ADP, and BS program enrollment."
+  },
+  {
+    "id": 2,
+    "title": "New Computer Lab Systems Installed",
+    "date": "2026-07-05",
+    "category": "Campus",
+    "excerpt": "Updated lab machines and networking support for Computer Science practicals."
+  },
+  {
+    "id": 3,
+    "title": "Scholarship Forms Available at Office",
+    "date": "2026-06-28",
+    "category": "Scholarships",
+    "excerpt": "Merit and need-based scholarship applications can be collected from admissions."
+  },
+  {
+    "id": 4,
+    "title": "Orientation Schedule Released",
+    "date": "2026-06-20",
+    "category": "Students",
+    "excerpt": "New students' orientation includes campus tour, department meetings, and portal access."
+  }
+]

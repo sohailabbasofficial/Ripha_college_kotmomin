@@ -1,0 +1,29 @@
+{
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Mid-Term Examination Schedule",
+      "date": "2026-07-01",
+      "body": "Mid-term exams for Intermediate and BS programs begin from July 20, 2026."
+    },
+    {
+      "id": 2,
+      "title": "Fee Submission Reminder",
+      "date": "2026-07-05",
+      "body": "Second installment deadline is July 25, 2026. Late fee may apply after due date."
+    },
+    {
+      "id": 3,
+      "title": "Library Card Renewal",
+      "date": "2026-07-08",
+      "body": "Students are advised to renew library cards before the new academic session."
+    }
+  ],
+  "quickLinks": [
+    { "label": "Download Prospectus", "href": "#" },
+    { "label": "Exam Date Sheet", "href": "#" },
+    { "label": "Fee Voucher Guide", "href": "#" },
+    { "label": "Academic Calendar", "href": "#" }
+  ],
+  "note": "This student portal page is a frontend demo with dummy data. Live LMS / ERP login can be integrated later."
+}

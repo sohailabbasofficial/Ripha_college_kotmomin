@@ -1,0 +1,66 @@
+{
+  "intro": "Sports facilities promoting fitness, teamwork, and competitive spirit through cricket, football, volleyball, badminton, and indoor games.",
+  "sports": [
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "description": "Outdoor cricket ground for practice matches and inter-house tournaments.",
+      "icon": "cricket",
+      "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=900&q=80"
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "description": "Football field for training sessions and annual sports gala events.",
+      "icon": "football",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80"
+    },
+    {
+      "id": "volleyball",
+      "name": "Volleyball",
+      "description": "Volleyball court for team practice and recreational play.",
+      "icon": "volleyball",
+      "image": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=900&q=80"
+    },
+    {
+      "id": "badminton",
+      "name": "Badminton",
+      "description": "Badminton courts with equipment for singles and doubles matches.",
+      "icon": "badminton",
+      "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=900&q=80"
+    },
+    {
+      "id": "indoor",
+      "name": "Indoor Games",
+      "description": "Table tennis, chess, and carrom facilities for indoor recreation.",
+      "icon": "indoor",
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=900&q=80"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "title": "Cricket Match",
+      "caption": "Inter-house tournament",
+      "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=900&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Football Ground",
+      "caption": "Sports gala day",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Athletics Track",
+      "caption": "Outdoor sports activity",
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=900&q=80"
+    },
+    {
+      "id": 4,
+      "title": "Sports Ground",
+      "caption": "Campus fitness facilities",
+      "image": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=900&q=80"
+    }
+  ]
+}

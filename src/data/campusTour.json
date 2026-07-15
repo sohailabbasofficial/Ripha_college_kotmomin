@@ -1,0 +1,69 @@
+{
+  "intro": "Explore the Kot Momin campus through our buildings, facilities, and student-life spaces.",
+  "gallery": [
+    {
+      "id": 1,
+      "title": "Main Building",
+      "caption": "Academic block entrance",
+      "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=900&q=80",
+      "category": "building"
+    },
+    {
+      "id": 2,
+      "title": "Reception",
+      "caption": "Front desk and visitor area",
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80",
+      "category": "reception"
+    },
+    {
+      "id": 3,
+      "title": "Central Library",
+      "caption": "Reading and reference hall",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=900&q=80",
+      "category": "library"
+    },
+    {
+      "id": 4,
+      "title": "Computer Lab",
+      "caption": "IT practical facility",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80",
+      "category": "labs"
+    },
+    {
+      "id": 5,
+      "title": "Biology Lab",
+      "caption": "Science practical lab",
+      "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=900&q=80",
+      "category": "labs"
+    },
+    {
+      "id": 6,
+      "title": "Sports Ground",
+      "caption": "Outdoor sports facility",
+      "image": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=900&q=80",
+      "category": "ground"
+    },
+    {
+      "id": 7,
+      "title": "Smart Classroom",
+      "caption": "Modern lecture room",
+      "image": "https://images.pexels.com/photos/159844/cellular-education-classroom-159844.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "category": "classrooms"
+    },
+    {
+      "id": 8,
+      "title": "Campus Corridor",
+      "caption": "Student learning spaces",
+      "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900&q=80",
+      "category": "building"
+    }
+  ],
+  "stops": [
+    { "id": 1, "title": "Building", "text": "Main academic block housing classrooms, faculty rooms, and administration." },
+    { "id": 2, "title": "Reception", "text": "Visitor reception and information desk at the campus entrance." },
+    { "id": 3, "title": "Library", "text": "Central library with books, reading halls, and digital resources." },
+    { "id": 4, "title": "Labs", "text": "Computer and biology laboratories for practical learning." },
+    { "id": 5, "title": "Ground", "text": "Sports ground for cricket, football, and outdoor activities." },
+    { "id": 6, "title": "Classrooms", "text": "Smart classrooms with projectors, LED displays, and modern furniture." }
+  ]
+}

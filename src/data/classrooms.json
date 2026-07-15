@@ -1,0 +1,40 @@
+{
+  "intro": "Smart Classrooms with multimedia projectors, LED displays, and modern furniture for engaging, comfortable learning.",
+  "images": [
+    {
+      "id": 1,
+      "title": "Smart Classroom",
+      "caption": "Technology-enabled lecture room",
+      "image": "https://images.pexels.com/photos/159844/cellular-education-classroom-159844.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    {
+      "id": 2,
+      "title": "Student Seating",
+      "caption": "Modern ergonomic furniture",
+      "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=900&q=80"
+    }
+  ],
+  "smartClassroom": [
+    "Multimedia teaching setup",
+    "Air-conditioned learning spaces",
+    "Acoustic-friendly room design",
+    "Attendance-friendly seating layout"
+  ],
+  "projector": [
+    "HD ceiling-mounted projectors",
+    "Large wall projection screens",
+    "Document camera support",
+    "Wireless presentation options"
+  ],
+  "led": [
+    "LED display panels in select rooms",
+    "Bright, energy-efficient lighting",
+    "Clear visibility from all seats"
+  ],
+  "furniture": [
+    "Ergonomic student desks and chairs",
+    "Teacher podium with storage",
+    "Whiteboards and notice boards",
+    "Clean, well-maintained interiors"
+  ]
+}

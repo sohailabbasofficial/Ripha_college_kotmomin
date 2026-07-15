@@ -1,0 +1,102 @@
+[
+  {
+    "id": "principal",
+    "name": "Dr. Muhammad Usman",
+    "category": "principal",
+    "designation": "Principal",
+    "department": "Administration",
+    "qualification": "PhD Education",
+    "gender": "male",
+    "email": "principal@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "vice-principal",
+    "name": "Mr. Kamran Hussain",
+    "category": "vice-principal",
+    "designation": "Vice Principal",
+    "department": "Administration",
+    "qualification": "M.Ed Educational Leadership",
+    "gender": "male",
+    "email": "viceprincipal@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "male-1",
+    "name": "Mr. Tariq Mahmood",
+    "category": "male-teachers",
+    "designation": "Lecturer",
+    "department": "Science",
+    "qualification": "MSc Physics",
+    "gender": "male",
+    "email": "t.mahmood@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "male-2",
+    "name": "Mr. Fahad Ali",
+    "category": "male-teachers",
+    "designation": "Lecturer",
+    "department": "Computer Science",
+    "qualification": "BS Computer Science",
+    "gender": "male",
+    "email": "f.ali@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "female-1",
+    "name": "Nasira Azam",
+    "category": "female-teachers",
+    "designation": "Lecturer",
+    "department": "English",
+    "qualification": "M.A English Language and Literature",
+    "gender": "female",
+    "email": "n.azam@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "female-2",
+    "name": "Mutrib Rubab",
+    "category": "female-teachers",
+    "designation": "Lecturer",
+    "department": "Botany",
+    "qualification": "M.Phil Botany",
+    "gender": "female",
+    "email": "m.rubab@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "female-3",
+    "name": "Umme Salma",
+    "category": "female-teachers",
+    "designation": "Lecturer",
+    "department": "Commerce",
+    "qualification": "MBA Finance",
+    "gender": "female",
+    "email": "u.salma@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "female-4",
+    "name": "Rimsha Rani",
+    "category": "female-teachers",
+    "designation": "Lecturer",
+    "department": "English",
+    "qualification": "BS English",
+    "gender": "female",
+    "email": "r.rani@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "female-5",
+    "name": "Toshiba Saifullah",
+    "category": "female-teachers",
+    "designation": "Lecturer",
+    "department": "Information Technology",
+    "qualification": "MSc Information Technology",
+    "gender": "female",
+    "email": "t.saifullah@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "female-6",
+    "name": "Kishwer Nazeer",
+    "category": "female-teachers",
+    "designation": "Lecturer",
+    "department": "Chemistry",
+    "qualification": "MSc Chemistry",
+    "gender": "female",
+    "email": "k.nazeer@riphahkotmomin.edu.pk"
+  }
+]

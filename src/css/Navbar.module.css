@@ -1,0 +1,474 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow 0.25s ease;
+}
+
+.scrolled {
+  box-shadow: 0 8px 24px rgba(11, 94, 215, 0.1);
+}
+
+/* ── Top bar ── */
+.topBar {
+  background: var(--primary-dark);
+  color: #dbeafe;
+  font-size: 0.82rem;
+}
+
+.topBarInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.45rem 0;
+  flex-wrap: wrap;
+}
+
+.topBarLeft,
+.topBarRight {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.topLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #dbeafe;
+  transition: color 0.2s ease;
+}
+
+.topLink:hover {
+  color: #fff;
+}
+
+/* ── Main bar (brand + toggle) ── */
+.mainBarWrap {
+  border-bottom: 1px solid var(--border);
+}
+
+.mainBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--nav-height);
+  position: relative;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.brandMark {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, var(--primary), var(--primary-dark));
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.brandText strong {
+  display: block;
+  font-size: clamp(0.82rem, 2vw, 0.98rem);
+  color: var(--primary-dark);
+  line-height: 1.25;
+}
+
+.brandText span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* ── Desktop CTAs (visible on large screens) ── */
+.desktopCtas {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.admitCta,
+.callCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.86rem;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.admitCta {
+  background: var(--primary);
+  color: #fff !important;
+}
+
+.admitCta:hover {
+  background: var(--primary-dark);
+}
+
+.callCta {
+  border: 1.5px solid var(--primary);
+  color: var(--primary) !important;
+  background: transparent;
+}
+
+.callCta:hover {
+  background: var(--accent);
+}
+
+/* ── Hamburger toggle ── */
+.menuToggle {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--primary);
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  font-size: 1.35rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.menuToggle:hover,
+.menuToggleOpen {
+  background: var(--accent);
+  border-color: #b6d4fe;
+}
+
+/* ── Overlay ── */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 46, 111, 0.45);
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.overlayVisible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ── Mobile drawer ── */
+.navDrawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(320px, 88vw);
+  height: 100vh;
+  height: 100dvh;
+  background: var(--white);
+  z-index: 1002;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: -8px 0 32px rgba(11, 94, 215, 0.12);
+  overflow: hidden;
+}
+
+.navDrawerOpen {
+  transform: translateX(0);
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.15rem;
+  background: var(--primary-dark);
+  color: #fff;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.drawerClose {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.navLinks {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.75rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.navLinks a {
+  display: block;
+  padding: 0.75rem 0.85rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navLinks a:hover,
+.navLinks .active {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+.mobileCtas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1rem 1.15rem 1.25rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+  flex-shrink: 0;
+}
+
+.mobileCtas .admitCta,
+.mobileCtas .callCta {
+  width: 100%;
+  text-align: center;
+  padding: 0.75rem 1rem;
+}
+
+/* ── Dropdown (shared) ── */
+.dropdown {
+  position: relative;
+}
+
+.dropdownBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dropdownBtn:hover,
+.dropdown.open .dropdownBtn {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+.chevron {
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.dropdown.open .chevron {
+  transform: rotate(180deg);
+}
+
+.dropdownMenu {
+  display: none;
+  padding: 0.25rem 0 0.5rem 0.75rem;
+}
+
+.dropdown.open .dropdownMenu {
+  display: block;
+}
+
+.dropdownMenu a {
+  display: block;
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.dropdownMenu a:hover,
+.dropdownMenu .active {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+/* ── Desktop horizontal nav (hidden on mobile) ── */
+.desktopNav {
+  display: none;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.desktopNavInner {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.35rem 0;
+  flex-wrap: wrap;
+}
+
+.desktopNavInner > a {
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.desktopNavInner > a:hover,
+.desktopNavInner > .active {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+.desktopNav .dropdownBtn {
+  width: auto;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.88rem;
+}
+
+.desktopNav .dropdownMenu {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  min-width: 220px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 0.45rem;
+  z-index: 10;
+}
+
+.desktopNav .dropdown.open .dropdownMenu {
+  display: block;
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   ══════════════════════════════════════ */
+
+/* Tablet & below: show drawer, hide desktop nav */
+@media (max-width: 1100px) {
+  .desktopNav {
+    display: none !important;
+  }
+
+  .navDrawer {
+    display: flex;
+  }
+}
+
+/* Desktop: show horizontal nav + CTAs, hide drawer toggle area nav */
+@media (min-width: 1101px) {
+  .menuToggle {
+    display: none;
+  }
+
+  .navDrawer,
+  .overlay {
+    display: none !important;
+  }
+
+  .desktopNav {
+    display: block;
+  }
+
+  .desktopCtas {
+    display: flex;
+  }
+
+  .mainBarWrap {
+    border-bottom: none;
+  }
+}
+
+/* Large desktop: slightly more spacing */
+@media (min-width: 1200px) {
+  .desktopNavInner {
+    gap: 0.2rem;
+  }
+
+  .desktopNavInner > a,
+  .desktopNav .dropdownBtn {
+    padding: 0.55rem 0.8rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile top bar */
+@media (max-width: 768px) {
+  .topBarInner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .topBarLeft {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .topBarRight {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .topEmail {
+    display: none;
+  }
+
+  .brandMark {
+    width: 40px;
+    height: 40px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .topHours {
+    font-size: 0.75rem;
+  }
+
+  .brandText span {
+    display: none;
+  }
+
+  .navDrawer {
+    width: 100vw;
+  }
+}

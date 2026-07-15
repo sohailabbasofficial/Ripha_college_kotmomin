@@ -1,0 +1,149 @@
+.applyBanner {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  border-radius: 20px;
+  padding: 2rem 2.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 640px) {
+  .applyBanner {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .applyBanner .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .processGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.applyBanner h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  margin-bottom: 0.4rem;
+}
+
+.applyBanner p {
+  color: #dbeafe;
+  max-width: 520px;
+}
+
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.processCard {
+  position: relative;
+  text-align: center;
+}
+
+.stepBadge {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+}
+
+.eligibilityCard h3 {
+  margin-bottom: 0.85rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.feeTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.feeTable th,
+.feeTable td {
+  padding: 1rem 1.15rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.feeTable th {
+  background: var(--accent);
+  color: var(--primary-dark);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.feeTable tbody tr:hover {
+  background: #f8fbff;
+}
+
+.feeTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.feeTable td {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.feeTable td:first-child {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.deadlineList {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.deadlineItem {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.deadlineItem strong {
+  display: block;
+  color: var(--primary-dark);
+  margin-bottom: 0.2rem;
+}
+
+@media (max-width: 1100px) {
+  .processGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .processGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .applyBanner {
+    padding: 1.5rem;
+  }
+}

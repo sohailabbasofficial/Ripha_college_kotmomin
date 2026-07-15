@@ -1,0 +1,89 @@
+{
+  "history": {
+    "title": "Our History",
+    "intro": "Riphah International College & University Kot Momin was established to bring quality Intermediate and higher education closer to students of Kot Momin and surrounding areas.",
+    "timeline": [
+      {
+        "year": "2010",
+        "title": "Campus Foundation",
+        "text": "The Kot Momin campus opened with Intermediate programs and a focus on values-based learning."
+      },
+      {
+        "year": "2014",
+        "title": "Academic Expansion",
+        "text": "Commerce, ICS, and support streams were strengthened with additional faculty and classrooms."
+      },
+      {
+        "year": "2018",
+        "title": "Facilities Upgrade",
+        "text": "Computer labs, biology lab enhancements, and library resources were expanded for practical learning."
+      },
+      {
+        "year": "2022",
+        "title": "Undergraduate Growth",
+        "text": "Undergraduate and associate pathways grew with stronger departmental structure and student services."
+      },
+      {
+        "year": "2026",
+        "title": "Continuous Excellence",
+        "text": "The campus continues to grow through modern teaching methods, community engagement, and student success."
+      }
+    ]
+  },
+  "vision": "To be a leading campus in the region, recognized for academic excellence, character development, professional readiness, and meaningful service to society.",
+  "mission": "To provide quality education grounded in Islamic values, empowering students with knowledge, skills, and ethics to become competent professionals and responsible citizens.",
+  "objectives": [
+    "Deliver high-quality teaching across Intermediate, Associate Degree, and Undergraduate programs.",
+    "Promote Islamic ethical values, integrity, and civic responsibility among students.",
+    "Provide modern classrooms, laboratories, library resources, and student support facilities.",
+    "Encourage research habits, critical thinking, and practical skill development.",
+    "Build partnerships with community, parents, and institutions for student success.",
+    "Support students through counseling, mentoring, extracurricular activities, and career guidance."
+  ],
+  "collegeIntroduction": {
+    "title": "College Introduction",
+    "text": "Riphah International College Kot Momin offers Intermediate and foundation-level education in a disciplined, student-friendly environment. Our college programs prepare learners for competitive university admissions and professional pathways while nurturing character, confidence, and academic discipline.",
+    "points": [
+      "FSc Pre-Medical, Pre-Engineering, ICS, and ICom pathways",
+      "Qualified subject teachers and continuous academic monitoring",
+      "Practical exposure through labs, library, and classroom assessments",
+      "Safe campus culture focused on respect, punctuality, and achievement"
+    ]
+  },
+  "universityIntroduction": {
+    "title": "University Introduction",
+    "text": "At the university level, Riphah International College & University Kot Momin provides undergraduate and associate degree programs designed for academic depth and career readiness. Students benefit from departmental mentoring, modern learning spaces, and a curriculum that balances theory with applied skills.",
+    "points": [
+      "Undergraduate offerings including BS and BBA tracks",
+      "Associate Degree pathways for flexible academic progression",
+      "Departmental leadership in Computer Science, Commerce, Management, and Humanities",
+      "Focus on employability, professional ethics, and lifelong learning"
+    ]
+  },
+  "achievements": [
+    {
+      "title": "7,000+ Graduates",
+      "text": "Alumni serving in education, business, health pathways, and community leadership roles."
+    },
+    {
+      "title": "Strong Intermediate Results",
+      "text": "Consistent board examination performance with dedicated coaching and revision support."
+    },
+    {
+      "title": "Modern Campus Facilities",
+      "text": "Upgraded computer labs, biology lab, smart classrooms, library, and sports facilities."
+    },
+    {
+      "title": "Scholarship Support",
+      "text": "Merit and need-based support enabling deserving students to continue their education."
+    },
+    {
+      "title": "Active Campus Life",
+      "text": "Annual events, sports galas, seminars, and community service activities."
+    },
+    {
+      "title": "Trusted Local Institution",
+      "text": "Recognized by families across Kot Momin for quality teaching and values-based education."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+/* ── Global responsive utilities ── */
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Container padding scales */
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 1.25rem, var(--container));
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 1.75rem;
+  }
+
+  .btn {
+    padding: 0.75rem 1.15rem;
+    font-size: 0.92rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+
+  .icon-box {
+    width: 46px;
+    height: 46px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 1rem, var(--container));
+  }
+
+  .section {
+    padding: 2.5rem 0;
+  }
+
+  .eyebrow {
+    font-size: 0.78rem;
+  }
+}
+
+/* Laptop: 2-col where 3-col grids get tight */
+@media (max-width: 1200px) and (min-width: 721px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet landscape */
+@media (max-width: 992px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: full-width buttons in forms */
+@media (max-width: 576px) {
+  .form .btn,
+  .form button[type='submit'] {
+    width: 100%;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Table overflow helper */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Stack CTA bands on mobile */
+@media (max-width: 640px) {
+  .actions,
+  .sectionTop {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  .sectionTop .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

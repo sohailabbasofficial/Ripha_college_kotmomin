@@ -1,0 +1,36 @@
+{
+  "college": {
+    "name": "Riphah International College & University",
+    "shortName": "RICU",
+    "campus": "Kot Momin",
+    "fullName": "Riphah International College & University Kot Momin",
+    "tagline": "Excellence in Education with Islamic Values",
+    "established": 2010,
+    "email": "info@riphahkotmomin.edu.pk",
+    "phone": "+92 300 1234567",
+    "whatsapp": "923001234567",
+    "address": "Main GT Road, Kot Momin, Sargodha, Punjab, Pakistan",
+    "hours": "Mon – Sat: 8:00 AM – 4:00 PM"
+  },
+  "stats": [
+    { "label": "Students", "value": 2500, "suffix": "+" },
+    { "label": "Teachers", "value": 120, "suffix": "+" },
+    { "label": "Departments", "value": 12, "suffix": "" },
+    { "label": "Programs", "value": 10, "suffix": "" },
+    { "label": "Graduates", "value": 7000, "suffix": "+" }
+  ],
+  "highlights": [
+    {
+      "title": "Quality Education",
+      "text": "Industry-aligned curricula designed to prepare graduates for leadership and service."
+    },
+    {
+      "title": "Modern Campus",
+      "text": "Well-equipped labs, library, classrooms, and recreational facilities for holistic growth."
+    },
+    {
+      "title": "Values-Based Culture",
+      "text": "An environment that nurtures character, integrity, and community responsibility."
+    }
+  ]
+}

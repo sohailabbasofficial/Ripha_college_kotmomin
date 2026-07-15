@@ -1,0 +1,38 @@
+{
+  "intro": "The campus cafeteria serves hygienic, affordable meals in a comfortable dining environment for students and staff.",
+  "images": [
+    {
+      "id": 1,
+      "title": "Food Counter",
+      "caption": "Fresh meals served daily",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Dining Area",
+      "caption": "Spacious seating for students",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Menu Display",
+      "caption": "Daily menu cards",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80"
+    }
+  ],
+  "menu": [
+    { "item": "Chicken Karahi + Rice", "price": "PKR 280" },
+    { "item": "Daal Chawal", "price": "PKR 150" },
+    { "item": "Chicken Sandwich", "price": "PKR 120" },
+    { "item": "Tea / Coffee", "price": "PKR 60" },
+    { "item": "Fresh Juice", "price": "PKR 100" },
+    { "item": "Samosa / Pakora", "price": "PKR 40" }
+  ],
+  "diningArea": [
+    "Indoor seating for 100+ students",
+    "Clean tables and serving counters",
+    "Ventilated and well-lit space",
+    "Separate male and female seating zones",
+    "Drinking water and wash area"
+  ]
+}

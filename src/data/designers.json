@@ -1,0 +1,18 @@
+{
+  "projectTitle": "Riphah International College & University Kot Momin — Official Website",
+  "designedBy": "Website Designed By",
+  "groupLeader": {
+    "name": "Samavia Arshad",
+    "role": "Group Leader",
+    "class": "ADP IT Management"
+  },
+  "members": [
+    { "name": "Saba Amjad", "role": "Frontend Developer" },
+    { "name": "Muqadar Bahar", "role": "UI Developer" }
+  ],
+  "certificate": {
+    "title": "Certificate of Completion",
+    "subtitle": "This website project was developed as part of the ADP IT Management program.",
+    "institution": "Riphah International College & University Kot Momin"
+  }
+}

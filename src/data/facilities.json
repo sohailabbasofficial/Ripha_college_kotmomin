@@ -1,0 +1,74 @@
+[
+  {
+    "id": "library",
+    "title": "Central Library",
+    "summary": "Quiet study spaces, digital resources, and curated academic collections.",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600&q=80",
+    "features": [
+      "10,000+ books and journals",
+      "Digital library access",
+      "Reading halls and group study rooms",
+      "Research assistance desk"
+    ]
+  },
+  {
+    "id": "classrooms",
+    "title": "Smart Classrooms",
+    "summary": "Comfortable, technology-enabled learning spaces across the campus.",
+    "image": "https://images.pexels.com/photos/159844/cellular-education-classroom-159844.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "features": [
+      "Multimedia projectors",
+      "Air-conditioned rooms",
+      "Interactive teaching boards",
+      "Seating for focused class delivery"
+    ]
+  },
+  {
+    "id": "computer-labs",
+    "title": "Computer Labs",
+    "summary": "Modern computing labs for programming, networking, and IT practicals.",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+    "features": [
+      "High-speed internet",
+      "Latest software tooling",
+      "Dedicated lab instructors",
+      "Scheduled practical sessions"
+    ]
+  },
+  {
+    "id": "bio-lab",
+    "title": "Biology Lab",
+    "summary": "Fully equipped biology laboratory for intermediate and foundation sciences.",
+    "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=600&q=80",
+    "features": [
+      "Microscopes and specimens",
+      "Safety protocols and PPE",
+      "Practical demonstration stations",
+      "Supervised experiment sessions"
+    ]
+  },
+  {
+    "id": "cafeteria",
+    "title": "Cafeteria",
+    "summary": "Hygienic cafeteria serving affordable meals and refreshments.",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80",
+    "features": [
+      "Fresh daily meals",
+      "Student-friendly pricing",
+      "Indoor seating areas",
+      "Clean drinking water facilities"
+    ]
+  },
+  {
+    "id": "sports",
+    "title": "Sports Facilities",
+    "summary": "Grounds and courts supporting competitive and recreational sports.",
+    "image": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=600&q=80",
+    "features": [
+      "Cricket and football grounds",
+      "Badminton courts",
+      "Indoor table tennis",
+      "Annual sports gala events"
+    ]
+  }
+]

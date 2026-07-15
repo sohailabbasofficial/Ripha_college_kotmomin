@@ -1,0 +1,37 @@
+{
+  "intro": "Modern Computer Lab with updated systems, high-speed internet, and programming tools for ICS, IT, and CS students.",
+  "images": [
+    {
+      "id": 1,
+      "title": "Computer Lab",
+      "caption": "Modern computing workstations",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Programming Session",
+      "caption": "Hands-on coding practicals",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&q=80"
+    }
+  ],
+  "systems": [
+    "Latest generation PCs with SSD storage",
+    "Dual monitors at instructor station",
+    "Licensed Windows and productivity software",
+    "Development tools for programming courses",
+    "Networked lab with central server backup"
+  ],
+  "internet": [
+    "High-speed campus broadband",
+    "Filtered academic internet access",
+    "Wi-Fi support in lab vicinity",
+    "Online learning platform access"
+  ],
+  "programming": [
+    "Python and C++ development environments",
+    "Web development tools (HTML, CSS, JS)",
+    "Database management practicals",
+    "IDE and compiler installations",
+    "Version control introduction sessions"
+  ]
+}

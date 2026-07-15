@@ -1,0 +1,182 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+}
+
+.profileCard {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 220px 1fr;
+  align-items: start;
+}
+
+.avatar {
+  width: 220px;
+  height: 260px;
+  border-radius: 18px;
+  background:
+    linear-gradient(160deg, rgba(11, 94, 215, 0.15), rgba(158, 197, 254, 0.55)),
+    linear-gradient(180deg, #9ec5fe, #0b5ed7);
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  font-size: 4rem;
+  border: 1px solid var(--border);
+}
+
+.messageBody {
+  white-space: pre-line;
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
+
+.signature {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.signature strong {
+  display: block;
+  color: var(--primary-dark);
+  font-size: 1.1rem;
+}
+
+.facultyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.facultyCard {
+  text-align: left;
+}
+
+.facultyAvatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--accent);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.tourStops {
+  display: grid;
+  gap: 1rem;
+}
+
+.tourStop {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.stopNumber {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--primary);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 1.5rem;
+}
+
+.mapBox {
+  min-height: 280px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(135deg, rgba(11, 94, 215, 0.08), rgba(158, 197, 254, 0.35)),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 19px,
+      rgba(11, 94, 215, 0.05) 20px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 19px,
+      rgba(11, 94, 215, 0.05) 20px
+    );
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-muted);
+}
+
+.portalNote {
+  background: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  color: var(--primary-dark);
+  margin-bottom: 1.5rem;
+}
+
+.principalLogo {
+  width: 75%;
+  max-width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .profileCard,
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .facultyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .avatar {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 640px) {
+  .facultyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .tourStop {
+    grid-template-columns: 48px 1fr;
+  }
+
+  .stopNumber {
+    width: 48px;
+    height: 48px;
+    font-size: 1rem;
+  }
+}

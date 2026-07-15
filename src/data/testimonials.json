@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Amina Fatima",
+    "role": "BS Computer Science Graduate",
+    "quote": "The faculty support and practical labs helped me build real skills for my career."
+  },
+  {
+    "id": 2,
+    "name": "Usman Tariq",
+    "role": "FSc Pre-Medical Student",
+    "quote": "Riphah Kot Momin gave me a disciplined, caring environment to focus on my studies."
+  },
+  {
+    "id": 3,
+    "name": "Hira Naveed",
+    "role": "BBA Student",
+    "quote": "From events to classrooms, every part of campus life encouraged confidence and growth."
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "computer-science",
+    "name": "Computer Science",
+    "head": "Dr. Ayesha Rahman",
+    "faculty": 18,
+    "description": "Software development, programming, algorithms, and modern computing technologies for academic and industry readiness.",
+    "programs": ["ICS", "ADP Computer Science", "BS Computer Science"],
+    "icon": "computer"
+  },
+  {
+    "id": "english",
+    "name": "English",
+    "head": "Dr. Nadia Farooq",
+    "faculty": 12,
+    "description": "English language, literature, linguistics, and communication skills for academic excellence and professional growth.",
+    "programs": ["FA", "ADP English", "BS English"],
+    "icon": "english"
+  },
+  {
+    "id": "information-technology",
+    "name": "Information Technology",
+    "head": "Mr. Fahad Iqbal",
+    "faculty": 14,
+    "description": "Networks, databases, web technologies, and enterprise IT systems with hands-on lab-based learning.",
+    "programs": ["FA IT", "DIT", "ADP IT", "BS IT"],
+    "icon": "it"
+  },
+  {
+    "id": "botany",
+    "name": "Botany",
+    "head": "Ms. Fatima Noor",
+    "faculty": 8,
+    "description": "Plant sciences, ecology, and laboratory-based study supporting FSc and biological science pathways.",
+    "programs": ["FSC Pre-Medical", "FSC Pre-Engineering"],
+    "icon": "botany"
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "head": "Prof. Imran Ali",
+    "faculty": 10,
+    "description": "Organic, inorganic, and physical chemistry with practical lab sessions for science stream students.",
+    "programs": ["FSC Pre-Medical", "FSC Pre-Engineering"],
+    "icon": "chemistry"
+  },
+  {
+    "id": "zoology",
+    "name": "Zoology",
+    "head": "Dr. Bilal Ahmed",
+    "faculty": 9,
+    "description": "Animal biology, physiology, and research-oriented learning for medical and life science careers.",
+    "programs": ["FSC Pre-Medical", "ADP Zoology"],
+    "icon": "zoology"
+  },
+  {
+    "id": "commerce",
+    "name": "Commerce",
+    "head": "Ms. Sara Khalid",
+    "faculty": 14,
+    "description": "Accounting, economics, banking, and business studies preparing students for commerce and management fields.",
+    "programs": ["ICom", "ADP Commerce", "BBA"],
+    "icon": "commerce"
+  }
+]

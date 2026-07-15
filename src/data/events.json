@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome Party",
+    "date": "2026-09-05",
+    "category": "Orientation",
+    "description": "A warm welcome for new students with introductions, campus tour, and entertainment.",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=900&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Sports Gala",
+    "date": "2026-03-20",
+    "category": "Sports",
+    "description": "Annual inter-house cricket, football, volleyball, and athletics competitions.",
+    "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=900&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Fun Fair",
+    "date": "2026-04-15",
+    "category": "Recreation",
+    "description": "Games, food stalls, and student-led activities for campus community enjoyment.",
+    "image": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=900&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Culture Day",
+    "date": "2026-05-10",
+    "category": "Cultural",
+    "description": "Traditional dress, performances, and cultural exhibitions celebrating diversity.",
+    "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Colour Day",
+    "date": "2026-06-01",
+    "category": "Campus Life",
+    "description": "Theme-based colour dress day with creative activities and group photos.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Convocation",
+    "date": "2026-11-20",
+    "category": "Academic",
+    "description": "Graduation ceremony honoring successful students and academic achievements.",
+    "image": "https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=900"
+  },
+  {
+    "id": 7,
+    "title": "Annual Function",
+    "date": "2026-12-10",
+    "category": "Celebration",
+    "description": "Grand annual event featuring speeches, awards, dramas, and student performances.",
+    "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=900&q=80"
+  }
+]

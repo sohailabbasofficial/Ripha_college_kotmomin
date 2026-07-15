@@ -1,0 +1,60 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.img {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.sm {
+  height: 42px;
+  width: auto;
+}
+
+.md {
+  height: 52px;
+  width: auto;
+}
+
+.lg {
+  height: 72px;
+  width: auto;
+}
+
+.text strong {
+  display: block;
+  font-size: clamp(0.78rem, 1.8vw, 0.92rem);
+  color: var(--primary-dark);
+  line-height: 1.25;
+}
+
+.text span {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.footer .text strong,
+.footer .text span {
+  color: #e7f1ff;
+}
+
+.footer .text span {
+  color: #cfe2ff;
+}
+
+@media (max-width: 480px) {
+  .text span {
+    display: none;
+  }
+
+  .md {
+    height: 46px;
+  }
+}

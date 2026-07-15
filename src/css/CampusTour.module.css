@@ -1,0 +1,42 @@
+.stops {
+  display: grid;
+  gap: 1rem;
+}
+
+.stop {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 1rem;
+  align-items: start;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.number {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.stop h3 {
+  color: var(--primary-dark);
+  margin-bottom: 0.35rem;
+}
+
+.stop p {
+  color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+  .stop { grid-template-columns: 48px 1fr; }
+  .number { width: 48px; height: 48px; font-size: 1rem; }
+}
