@@ -4,20 +4,20 @@
     "shortName": "RICU",
     "campus": "Kot Momin",
     "fullName": "Riphah International College & University Kot Momin",
-    "tagline": "Excellence in Education with Islamic Values",
+    "tagline": "Building Future Leaders",
     "established": 2010,
     "email": "info@riphahkotmomin.edu.pk",
-    "phone": "+92 300 1234567",
-    "whatsapp": "923001234567",
-    "address": "Main GT Road, Kot Momin, Sargodha, Punjab, Pakistan",
+    "phone": "0310-6681075",
+    "whatsapp": "923106681075",
+    "address": "Model Colony, Saim Nala, Kotmomin",
     "hours": "Mon – Sat: 8:00 AM – 4:00 PM"
   },
   "stats": [
-    { "label": "Students", "value": 2500, "suffix": "+" },
-    { "label": "Teachers", "value": 120, "suffix": "+" },
-    { "label": "Departments", "value": 12, "suffix": "" },
-    { "label": "Programs", "value": 10, "suffix": "" },
-    { "label": "Graduates", "value": 7000, "suffix": "+" }
+    { "label": "Students", "value": 300, "suffix": "+" },
+    { "label": "Teachers", "value": 15, "suffix": "+" },
+    { "label": "Departments", "value": 7, "suffix": "" },
+    { "label": "Programs", "value": 6, "suffix": "" },
+    { "label": "Campus", "value": 1, "suffix": "" }
   ],
   "highlights": [
     {

@@ -18,6 +18,19 @@ import facilities from '../data/facilities.json'
 import faculty from '../data/faculty.json'
 import images from '../data/images.json'
 import gallery from '../data/gallery.json'
+import chairmanPhoto from '../assets/chairman.png'
+import principalPhoto from '../assets/principal.png'
+import shahbazPhoto from '../assets/teacher-shahbaz.png'
+import teacher2Photo from '../assets/teacher-2.png'
+import teacher3Photo from '../assets/teacher-3.png'
+
+const facultyPhotos = {
+  chairman: chairmanPhoto,
+  principal: principalPhoto,
+  shahbaz: shahbazPhoto,
+  teacher2: teacher2Photo,
+  teacher3: teacher3Photo,
+}
 import news from '../data/news.json'
 import programsData from '../data/programs.json'
 import testimonials from '../data/testimonials.json'
@@ -259,40 +272,46 @@ function Home() {
           </div>
           <div className={styles.facultyPreview}>
             {[
+              faculty.find((m) => m.id === 'chairman'),
               faculty.find((m) => m.id === 'principal'),
-              faculty.find((m) => m.id === 'female-1'),
-              faculty.find((m) => m.id === 'female-2'),
-              faculty.find((m) => m.id === 'female-5'),
+              faculty.find((m) => m.id === 'male-1'),
+              faculty.find((m) => m.id === 'male-2'),
             ]
               .filter(Boolean)
-              .map((member) => (
-                <article key={member.id} className={styles.eduCard}>
-                  <div className={styles.eduHeader} />
-                  <div className={styles.eduAvatarWrap}>
-                    <img
-                      src={member.gender === 'female' ? images.faculty.female : images.faculty.male}
-                      alt={member.name}
-                      className={styles.eduAvatar}
-                      loading="lazy"
-                      onError={(e) => {
-                        e.currentTarget.src =
-                          member.gender === 'female'
-                            ? images.faculty.female
-                            : images.faculty.male
-                      }}
-                    />
-                  </div>
-                  <div className={styles.eduBody}>
-                    <span className={styles.eduRole}>{member.designation}</span>
-                    <h3>{member.name}</h3>
-                    <p className={styles.eduDept}>{member.department}</p>
-                    <p className={styles.eduQual}>{member.qualification}</p>
-                    <Link to="/faculty" className={styles.eduLink}>
-                      View Profile →
-                    </Link>
-                  </div>
-                </article>
-              ))}
+              .map((member) => {
+                const photo =
+                  (member.photo && facultyPhotos[member.photo]) ||
+                  (member.gender === 'female' ? images.faculty.female : images.faculty.male)
+
+                return (
+                  <article key={member.id} className={styles.eduCard}>
+                    <div className={styles.eduHeader} />
+                    <div className={styles.eduAvatarWrap}>
+                      <img
+                        src={photo}
+                        alt={member.name}
+                        className={styles.eduAvatar}
+                        loading="lazy"
+                        onError={(e) => {
+                          e.currentTarget.src =
+                            member.gender === 'female'
+                              ? images.faculty.female
+                              : images.faculty.male
+                        }}
+                      />
+                    </div>
+                    <div className={styles.eduBody}>
+                      <span className={styles.eduRole}>{member.designation}</span>
+                      <h3>{member.name}</h3>
+                      <p className={styles.eduDept}>{member.department}</p>
+                      <p className={styles.eduQual}>{member.qualification}</p>
+                      <Link to="/faculty" className={styles.eduLink}>
+                        View Profile →
+                      </Link>
+                    </div>
+                  </article>
+                )
+              })}
           </div>
         </div>
       </section>

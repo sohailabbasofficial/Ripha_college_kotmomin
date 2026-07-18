@@ -37,4 +37,4 @@ src/
 See `DUMMY_DATA_LIST.md` for all replaceable content.
 
 ## Theme
-Primary: `#0B5ED7` · White · Light Blue accent
+Primary: `#0B5ED7` ï¿½ White ï¿½ Light Blue accent

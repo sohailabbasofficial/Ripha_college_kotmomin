@@ -1,4 +1,4 @@
-import logo from '../assets/logo.png'
+import principalPhoto from '../assets/principal.png'
 import principal from '../data/principal.json'
 import PageHero from '../components/PageHero'
 import styles from '../css/Pages.module.css'
@@ -18,7 +18,11 @@ function PrincipalMessage() {
         <div className="container">
           <article className={`card ${styles.profileCard}`}>
             <div className={styles.avatar}>
-              <img src={logo} alt="Riphah International College" className={styles.principalLogo} />
+              <img
+                src={principalPhoto}
+                alt={person.name}
+                className={styles.principalLogo}
+              />
             </div>
             <div>
               <p className="eyebrow">From the Principal&apos;s Desk</p>

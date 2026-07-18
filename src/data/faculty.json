@@ -1,43 +1,58 @@
 [
   {
+    "id": "chairman",
+    "name": "Campus Chairman",
+    "category": "chairman",
+    "designation": "Chairman",
+    "department": "Administration",
+    "qualification": "Campus Leadership",
+    "gender": "male",
+    "photo": "chairman",
+    "email": "chairman@riphahkotmomin.edu.pk"
+  },
+  {
     "id": "principal",
-    "name": "Dr. Muhammad Usman",
+    "name": "Campus Principal",
     "category": "principal",
     "designation": "Principal",
     "department": "Administration",
-    "qualification": "PhD Education",
+    "qualification": "Academic Leadership",
     "gender": "male",
+    "photo": "principal",
     "email": "principal@riphahkotmomin.edu.pk"
   },
   {
-    "id": "vice-principal",
-    "name": "Mr. Kamran Hussain",
-    "category": "vice-principal",
-    "designation": "Vice Principal",
-    "department": "Administration",
-    "qualification": "M.Ed Educational Leadership",
-    "gender": "male",
-    "email": "viceprincipal@riphahkotmomin.edu.pk"
-  },
-  {
     "id": "male-1",
-    "name": "Mr. Tariq Mahmood",
+    "name": "Sir Shahbaz",
     "category": "male-teachers",
-    "designation": "Lecturer",
-    "department": "Science",
-    "qualification": "MSc Physics",
+    "designation": "Teacher",
+    "department": "Faculty",
+    "qualification": "Teaching Faculty",
     "gender": "male",
-    "email": "t.mahmood@riphahkotmomin.edu.pk"
+    "photo": "shahbaz",
+    "email": "shahbaz@riphahkotmomin.edu.pk"
   },
   {
     "id": "male-2",
-    "name": "Mr. Fahad Ali",
+    "name": "Male Teacher",
     "category": "male-teachers",
-    "designation": "Lecturer",
-    "department": "Computer Science",
-    "qualification": "BS Computer Science",
+    "designation": "Teacher",
+    "department": "Faculty",
+    "qualification": "Teaching Faculty",
     "gender": "male",
-    "email": "f.ali@riphahkotmomin.edu.pk"
+    "photo": "teacher2",
+    "email": "teacher2@riphahkotmomin.edu.pk"
+  },
+  {
+    "id": "male-3",
+    "name": "Male Teacher",
+    "category": "male-teachers",
+    "designation": "Teacher",
+    "department": "Faculty",
+    "qualification": "Teaching Faculty",
+    "gender": "male",
+    "photo": "teacher3",
+    "email": "teacher3@riphahkotmomin.edu.pk"
   },
   {
     "id": "female-1",

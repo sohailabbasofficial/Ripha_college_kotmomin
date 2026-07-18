@@ -1,20 +1,33 @@
 import { FiMail } from 'react-icons/fi'
 import images from '../data/images.json'
 import faculty from '../data/faculty.json'
+import chairmanPhoto from '../assets/chairman.png'
+import principalPhoto from '../assets/principal.png'
+import shahbazPhoto from '../assets/teacher-shahbaz.png'
+import teacher2Photo from '../assets/teacher-2.png'
+import teacher3Photo from '../assets/teacher-3.png'
 import PageHero from '../components/PageHero'
 import styles from '../css/Faculty.module.css'
 
+const photoMap = {
+  chairman: chairmanPhoto,
+  principal: principalPhoto,
+  shahbaz: shahbazPhoto,
+  teacher2: teacher2Photo,
+  teacher3: teacher3Photo,
+}
+
 const sections = [
+  {
+    id: 'chairman',
+    title: 'Chairman',
+    subtitle: 'Campus leadership guiding vision, growth, and institutional standards.',
+    layout: 'leadership',
+  },
   {
     id: 'principal',
     title: 'Principal',
     subtitle: 'Academic leadership guiding the campus vision and standards.',
-    layout: 'leadership',
-  },
-  {
-    id: 'vice-principal',
-    title: 'Vice Principal',
-    subtitle: 'Supporting administration, discipline, and academic coordination.',
     layout: 'leadership',
   },
   {
@@ -31,8 +44,13 @@ const sections = [
   },
 ]
 
+function getPhoto(member) {
+  if (member.photo && photoMap[member.photo]) return photoMap[member.photo]
+  return member.gender === 'female' ? images.faculty.female : images.faculty.male
+}
+
 function FacultyCard({ member, leadership = false }) {
-  const photo = member.gender === 'female' ? images.faculty.female : images.faculty.male
+  const photo = getPhoto(member)
 
   return (
     <article className={`${styles.facultyCard} ${leadership ? styles.leadership : ''}`}>
@@ -63,7 +81,7 @@ function Faculty() {
     <div className="page">
       <PageHero
         title="Faculty Members"
-        subtitle="Meet the Principal, Vice Principal, and teaching faculty at Kot Momin campus."
+        subtitle="Meet the Chairman, Principal, and teaching faculty at Kot Momin campus."
         crumbs={[{ label: 'Faculty Members' }]}
       />
 
